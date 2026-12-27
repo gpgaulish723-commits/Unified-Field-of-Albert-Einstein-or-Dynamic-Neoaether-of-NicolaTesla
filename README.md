@@ -4,7 +4,7 @@
 * **Author:** David Constantinovitch Grigor'yan
 * **Affiliation:** Ryazan Institute (Branch) of Moscow State Open University (MSOU; now Moscow Polytechnic University), Ryazan, Russian Federation
 * **Revision:** 21.11.2 (December 22, 2026)
-* **ORCID:https: //orcid.org/0009-0000-9082-1619
+* **ORCID:**https://orcid.org/0009-0000-9082-1619
 * **Official DOI (DataCite / OpenAIRE):**[ Official DOI (DataCite / OpenAIRE): 10.5281/zenodo.25539660](https://doi.org/10.5281/zenodo.24846350)
 * **Zenodo Archive Record:** [<a href="[https://zenodo.org">zenodo.org/records/25539660](https://doi.org/10.5281/zenodo.25539660)</a>](https://doi.org/10.5281/zenodo.25539660)
 * * **European Research Catalog (OpenAIRE):** [https://openaire.eu]([[[https://openaire.eu](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.25539660)](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.25539660))](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.25539660)
