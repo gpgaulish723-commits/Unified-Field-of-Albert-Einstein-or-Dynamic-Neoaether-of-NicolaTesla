@@ -4,9 +4,9 @@
 * **Author:** David Constantinovitch Grigor'yan
 * **Affiliation:** Ryazan Institute (Branch) of Moscow State Open University (MSOU; now Moscow Polytechnic University), Ryazan, Russian Federation
 * **Revision:** 21.11.2 (December 22, 2026)
-* **ORCID:** <a href="https://orcid.org">0009-0000-9082-1619</a>
+* **ORCID:** [<a href="https://orcid.org">0009-0000-9082-1619</a>](https://orcid.org/0009-0000-9082-1619)
 * **Official DOI (DataCite / OpenAIRE):** <a href="https://doi.org">10.5281/zenodo.25539660</a>
-* **Zenodo Archive Record:** <a href="https://zenodo.org">zenodo.org/records/25539660</a>
+* **Zenodo Archive Record:** [<a href="[https://zenodo.org">zenodo.org/records/25539660](https://doi.org/10.5281/zenodo.25539660)</a>](https://doi.org/10.5281/zenodo.25539660)
 * **Full Text:** <a href="./Unified_Field_Dynamic_Neoaether_Rev.%2021.11.2.txt">Download Preprint (Rev. 21.11.2)</a>
 * **License:** CC BY 4.0
 
