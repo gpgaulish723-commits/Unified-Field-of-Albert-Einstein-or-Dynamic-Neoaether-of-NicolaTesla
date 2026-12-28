@@ -8,7 +8,7 @@
 * **Official DOI (DataCite / OpenAIRE):**[ Official DOI (DataCite / OpenAIRE): 10.5281/zenodo.25539660](https://doi.org/10.5281/zenodo.24846350)
 * **Zenodo Archive Record:** [<a href="[https://zenodo.org">zenodo.org/records/25539660](https://doi.org/10.5281/zenodo.25539660)</a>](https://doi.org/10.5281/zenodo.25539660)
 * * **European Research Catalog (OpenAIRE):** [https://openaire.eu]([[[https://openaire.eu](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.25539660)](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.25539660))](https://explore.openaire.eu/search/result?pid=10.5281%2Fzenodo.25539660)
-https://www.academia.edu/185053546/UNIFIED_FIELD_DYNAMIC_NEOAETHER_3D_VISCOELASTIC_SUBSTRATE_Not_19th_Century_Static_Gas_Aether
+* **academia.edu:**https://www.academia.edu/185053546/UNIFIED_FIELD_DYNAMIC_NEOAETHER_3D_VISCOELASTIC_SUBSTRATE_Not_19th_Century_Static_Gas_Aether
 * **Full Text:** <a href="./Unified_Field_Dynamic_Neoaether_Rev.%2021.11.2.txt">Download Preprint (Rev. 21.11.2)</a>
 * **License:** CC BY 4.0
 * **Open Peer Review Request (PREreview):** [Submit or read reviews here](https://prereview.org/en-us/preprints/doi-10.5281-zenodo.25539660)
